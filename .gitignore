@@ -1,0 +1,9 @@
+node_modules
+dist
+.wrangler
+.wrangler-config
+.playwright-browsers/
+.dev.vars
+*.tsbuildinfo
+test-results/
+playwright-report/

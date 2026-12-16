@@ -1,0 +1,20 @@
+name = "hush-private-rooms"
+main = "worker/index.ts"
+compatibility_date = "2024-12-30"
+compatibility_flags = ["nodejs_compat"]
+assets = { directory = "./dist", binding = "ASSETS", not_found_handling = "single-page-application" }
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[vars]
+ROOM_TTL_SECONDS = "3600"
+TURN_URLS = ""
+MAX_ATTACHMENT_SIZE_MB = "25"
+
+# Configure TURN_URLS and the TURN_SHARED_SECRET secret when using a TURN provider.
